@@ -6,21 +6,21 @@ This repository contains the implementation of a machine learning–based early-
 
 The project frames student performance prediction as a multi-class classification task and compares Logistic Regression and Random Forest Classifier models. The code includes:
 
-Data loading and preprocessing (handling categorical variables, encoding, and feature engineering)
+> Data loading and preprocessing (handling categorical variables, encoding, and feature engineering)
 
-Train–test splitting and class distribution analysis
+> Train–test splitting and class distribution analysis
 
-Feature importance computation
+> Feature importance computation
 
-Model training, evaluation, and prediction output
+> Model training, evaluation, and prediction output
 
 ***Key Features:***
 
-Predicts at‑risk students based on academic and behavioral features (SGPA, CGPA, attendance, study hours, social media usage, etc.)
+> Predicts at‑risk students based on academic and behavioral features (SGPA, CGPA, attendance, study hours, social media usage, etc.)
 
-Provides interpretable feature importance to help educators understand which factors contribute most to risk classification
+> Provides interpretable feature importance to help educators understand which factors contribute most to risk classification
 
-Modular Jupyter notebook style, making it easy to experiment with different models and features
+> Modular Jupyter notebook style, making it easy to experiment with different models and features
 
 
 ***Dataset:***
